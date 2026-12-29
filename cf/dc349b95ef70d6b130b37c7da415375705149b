@@ -1,0 +1,19 @@
+_posts/2026-12-29-magi2-day0.md
+  s_1f60e63363a4ac::t_f1d9c5e2894782 477-478,481-483,485
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cfdc349b95ef70d6b130b37c7da415375705149b",
+  "prompts": {},
+  "sessions": {
+    "s_1f60e63363a4ac": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bfa2-74b2-7171-97d7-158b7b1ac3f0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fan2956 <zhoufan53@huawei.com>"
+    }
+  }
+}
